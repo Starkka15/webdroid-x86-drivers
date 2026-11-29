@@ -1,0 +1,11 @@
+id=org.webdroid.driver.samsung-700t-accelerometer
+version=1.0.0
+make=Samsung
+model=Series 7 Slate (700T)
+name=Samsung 700T Accelerometer
+hardware=ST LIS331DLH accelerometer, at address 0x18 on the Intel SMBus
+devices=Samsung Series 7 Slate PCs whose firmware reports the model as "700T" (the tablet this was made on reports exactly that).
+checks=Does nothing unless the firmware's maker is "SAMSUNG ELECTRONICS CO., LTD." and its product name is exactly "700T".
+description=Makes the screen turn with the tablet on the Samsung Series 7 Slate (700T).
+full=The 700T's firmware lists its accelerometer but never says which bus it is on, so Linux never starts a driver for it and Android sees no accelerometer: the screen never turns. This driver starts the standard Linux driver for the chip at every boot and turns its axes to match the screen, for Android's sensors and Lunacy's auto-rotate.
+reboot=yes

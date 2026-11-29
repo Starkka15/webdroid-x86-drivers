@@ -1,0 +1,4 @@
+# The drivers signing key never goes in this repository.
+*.pem
+*.key
+*.pk8

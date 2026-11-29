@@ -1,0 +1,12 @@
+Package: org.webdroid.driver.samsung-700t-accelerometer
+Version: 1.0.0
+Section: Samsung Series 7 Slate (700T)
+Priority: optional
+Architecture: all
+Maintainer: WebDroid x86
+Description: Samsung 700T Accelerometer
+Source: {"Title": "Samsung 700T Accelerometer", "Type": "Linux Daemon", "Category": "Samsung Series 7 Slate (700T)", "Feed": "WebDroid x86 Drivers", "Source": "https://github.com/Starkka15/webdroid-x86-drivers/tree/main/drivers/samsung/700t/accelerometer", "License": "GPL-3.0", "FullDescription": "<b>For:</b> Samsung Series 7 Slate PCs whose firmware reports the model as &quot;700T&quot; (the tablet this was made on reports exactly that).<br><b>Hardware:</b> ST LIS331DLH accelerometer, at address 0x18 on the Intel SMBus<br><b>Checks first:</b> Does nothing unless the firmware&#x27;s maker is &quot;SAMSUNG ELECTRONICS CO., LTD.&quot; and its product name is exactly &quot;700T&quot;.<br><br>The 700T&#x27;s firmware lists its accelerometer but never says which bus it is on, so Linux never starts a driver for it and Android sees no accelerometer: the screen never turns. This driver starts the standard Linux driver for the chip at every boot and turns its axes to match the screen, for Android&#x27;s sensors and Lunacy&#x27;s auto-rotate.<br><br>Restart the device after installing or removing it.", "PostInstallFlags": "RestartDevice", "PostUpdateFlags": "RestartDevice", "PostRemoveFlags": "RestartDevice"}
+Filename: org.webdroid.driver.samsung-700t-accelerometer_1.0.0_all.ipk
+Size: 2986
+MD5Sum: b3e91099d3ac537f1dcb3b61f561bc92
+
