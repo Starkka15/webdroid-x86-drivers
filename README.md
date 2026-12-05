@@ -89,6 +89,12 @@ Commit the feed with the drivers. Preware reads it from
 |---|---|---|
 | [Accelerometer](drivers/samsung/700t/accelerometer) | ST LIS331DLH at 0x18 on the Intel SMBus | No auto-rotate. The firmware names the chip but not its bus, so no driver claims it. This binds it and turns its axes to match the screen. |
 
+### Dell Venue 11 Pro (7140)
+
+| Driver | Hardware | Fixes |
+|---|---|---|
+| [Cameras](drivers/dell/venue-11-pro-7140/cameras) | Front Integrated_Webcam_FHD (USB 0bda:5757), rear Integrated_Webcam_8M (USB 114d:1002) | Both cameras show as rear cameras. This marks the front one as front. Needs a WebDroid x86 build from December 2026 or later. |
+
 ### Generic
 
 None yet.

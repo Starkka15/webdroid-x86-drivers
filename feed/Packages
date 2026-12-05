@@ -1,3 +1,15 @@
+Package: org.webdroid.driver.dell-venue-11-pro-7140-cameras
+Version: 1.0.0
+Section: Dell Venue 11 Pro (7140)
+Priority: optional
+Architecture: all
+Maintainer: WebDroid x86
+Description: Dell Venue 11 Pro 7140 Cameras
+Source: {"Title": "Dell Venue 11 Pro 7140 Cameras", "Type": "Linux Daemon", "Category": "Dell Venue 11 Pro (7140)", "Feed": "WebDroid x86 Drivers", "Source": "https://github.com/Starkka15/webdroid-x86-drivers/tree/main/drivers/dell/venue-11-pro-7140/cameras", "License": "GPL-3.0", "FullDescription": "<b>For:</b> Dell Venue 11 Pro tablets whose firmware reports the model as &quot;Venue 11 Pro 7140&quot; (the one this was made on reports exactly that). Not the 5130, 7130 or 7139, which haven&#x27;t been checked.<br><b>Hardware:</b> Front: Integrated_Webcam_FHD (USB 0bda:5757). Rear: Integrated_Webcam_8M (USB 114d:1002).<br><b>Checks first:</b> Does nothing unless the firmware&#x27;s maker is &quot;Dell Inc.&quot; and its product name is exactly &quot;Venue 11 Pro 7140&quot;. It only names the two cameras by their USB ids.<br><br>Android drives the Venue&#x27;s two built-in cameras as USB webcams, and treats every USB webcam as a rear camera, so camera apps can&#x27;t tell the front camera from the rear one and video calls may use the wrong one. This driver tells Android which camera faces which way. It needs a WebDroid x86 build from December 2026 or later; older builds ignore it.<br><br>Restart the device after installing or removing it.", "PostInstallFlags": "RestartDevice", "PostUpdateFlags": "RestartDevice", "PostRemoveFlags": "RestartDevice"}
+Filename: org.webdroid.driver.dell-venue-11-pro-7140-cameras_1.0.0_all.ipk
+Size: 2774
+MD5Sum: bd157ccb501e330c06bedfc70e3b93f4
+
 Package: org.webdroid.driver.samsung-700t-accelerometer
 Version: 1.0.0
 Section: Samsung Series 7 Slate (700T)
